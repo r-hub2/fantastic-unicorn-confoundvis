@@ -51,6 +51,6 @@ URL: https://github.com/subirhait/confoundvis
 BugReports: https://github.com/subirhait/confoundvis/issues
 NeedsCompilation: no
 Config/roxygen2/version: 8.1.1
-Packaged: 2026-12-06 23:01:21 UTC; subir
+Packaged: 2026-12-06 22:01:06 UTC; root
 Author: Subir Hait [aut, cre] (<https://orcid.org/0009-0004-9871-9677>)
 Maintainer: Subir Hait <haitsubi@msu.edu>
